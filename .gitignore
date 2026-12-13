@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+
+# Benchmark data, experiment outputs, and logs
+tasks/
+final_benchmark/
+outputs*/
+output-transfer*/
+results/
+logs/
+*.csv
+
+# OS artifacts
+.DS_Store
